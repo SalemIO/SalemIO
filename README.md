@@ -1,13 +1,14 @@
-<a href="https://salem-alsultan.vercel.app/">
-  <img src="./orbit.svg" width="100%" alt="Salem Alsultan · Computer Engineering · Open my portfolio">
-</a>
+<a href="https://salem-alsultan.vercel.app/"><img src="./counter.svg" width="100%" alt="Salem Alsultan · Computer Engineering. A four-bit counter runs from 0 to 10 and back. Open my portfolio."></a>
 
-I study Computer Engineering at the **American University of the Middle East** in Kuwait. I like testing the moments when a circuit changes state. Can both roads get a green light at once? Does a counter reverse exactly at ten?
+I study computer engineering at the **American University of the Middle East** in Kuwait. The animation above recreates my microcontroller project. Watch the counter reverse at both limits, `9 → 10 → 9` and `1 → 0 → 1`.
 
-### Interactive portfolio
+<p align="center">
+  <a href="https://salem-alsultan.vercel.app/#projects"><img src="./logic.svg" width="49%" alt="Try the traffic light controller and up/down counter demos"></a>
+  <a href="https://salemio.github.io/gpa-calculator/"><img src="./gradebook.svg" width="49%" alt="Open Gradebook, a GPA calculator with screenshot import"></a>
+</p>
 
-[![Traffic light controller and up/down counter](https://raw.githubusercontent.com/SalemIO/portfolio/main/demos.svg)](https://salem-alsultan.vercel.app/#projects)
+I designed a traffic light controller in **Verilog** with **Quartus**. I use **ModelSim** to simulate circuits and **Cisco Packet Tracer** to build virtual networks.
 
-[**Try the demos**](https://salem-alsultan.vercel.app/#projects) · [Read the source](https://github.com/SalemIO/portfolio) · [Open my portfolio](https://salem-alsultan.vercel.app/)
+I’m looking for an internship in **hardware verification, software testing, or networking**.
 
-I use **Verilog, Quartus and ModelSim** for digital design and **Cisco Packet Tracer** for networking. I’m looking for an internship in hardware verification, software testing or networking.
+[**Portfolio**](https://salem-alsultan.vercel.app/)  ·  [Circuit demo source](https://github.com/SalemIO/portfolio)  ·  [Gradebook source](https://github.com/SalemIO/gpa-calculator)
